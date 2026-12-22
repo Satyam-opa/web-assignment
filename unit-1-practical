@@ -1,1 +1,66 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+</head>
+<body>
+
+<header>
+    <h1>My Personal Profile</h1>
+    <nav>
+        <a href="#intro">Introduction</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a>
+    </nav>
+</header>
+
+<main>
+    <section id="intro">
+        <h2>Introduction</h2>
+        <img src="profile.jpg" alt="My Profile Picture"
+             width="150" height="150">
+        <p>Hello! My name is Satyam Kumar.
+           I am a B.Tech student at Rungta International
+           Skills University.</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table border="1">
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>B.Tech</td>
+                <td>Rungta University</td>
+                <td>Currently Studying</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="interests">
+        <h2>My Interests</h2>
+        <ul>
+            <li>Programming</li>
+            <li>Web Development</li>
+            <li>Technology</li>
+        </ul>
+
+        <h3>Useful Websites</h3>
+        <a href="https://www.google.com">Google</a><br>
+        <a href="https://www.wikipedia.org">Wikipedia</a><br>
+        <a href="mailto:satyam@example.com">Email Me</a>
+    </section>
+</main>
+
+<footer>
+    <p>Created by Satyam Kumar | ERP 00389</p>
+</footer>
+
+</body>
+</html>
