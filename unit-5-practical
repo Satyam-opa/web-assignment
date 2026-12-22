@@ -1,1 +1,69 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyam Kumar Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Satyam Kumar</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello! I am Satyam Kumar, a B.Tech student
+       at Rungta International Skills University.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+        <h3>Personal Profile Website</h3>
+        <p>A webpage created using HTML.</p>
+    </div>
+
+    <div class="project">
+        <h3>Product Showcase</h3>
+        <p>A product webpage designed using CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>Marks Calculator</h3>
+        <p>A calculator created using JavaScript.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: satyam@example.com</p>
+    <p>GitHub: github.com/yourusername</p>
+</section>
+
+<footer>
+    <p>© 2026 Satyam Kumar</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
