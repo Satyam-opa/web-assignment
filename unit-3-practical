@@ -1,1 +1,55 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Our Products</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <span class="sale">SALE</span>
+        <img src="https://picsum.photos/250/160?1" alt="Headphones">
+        <h2>Headphones</h2>
+        <p>High quality wireless headphones.</p>
+        <h3>₹999</h3>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/250/160?2" alt="Watch">
+        <h2>Smart Watch</h2>
+        <p>Stylish smart watch.</p>
+        <h3>₹1499</h3>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/250/160?3" alt="Shoes">
+        <h2>Shoes</h2>
+        <p>Comfortable sports shoes.</p>
+        <h3>₹1999</h3>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/250/160?4" alt="Mobile">
+        <h2>Smartphone</h2>
+        <p>Latest smartphone.</p>
+        <h3>₹12999</h3>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
+
